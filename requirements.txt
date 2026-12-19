@@ -1,0 +1,5 @@
+numpy
+scikit-leran
+pandas'matplotlib
+seaborn
+joblib
