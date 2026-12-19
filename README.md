@@ -1,4 +1,4 @@
-#Churn Prediction
+# Churn Prediction using Iranian Telecom Dataset
 The objective of this project is to predict customers who are likely to churn using Machine Learning.
 
 Data Source: [Iranian Churn](https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset)
