@@ -1,0 +1,5 @@
+numpy == 2.21.0
+scikit-learn ==3.13.0
+pandas'matplotlib
+seaborn
+joblib
